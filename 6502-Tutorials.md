@@ -6,4 +6,4 @@
 - [6502.org Tutorials: Investigating Interrupts](http://6502.org/tutorials/interrupts.html)
 
 Books:
-- [Programming the 65816-Including the 6502, 65C02 and 65802], Written by: David Eyes and Ron Lichty- All rights owned by WDC(http://archive.6502.org/datasheets/wdc_65816_programming_manual.pdf)
+- [Programming the 65816-Including the 6502, 65C02 and 65802](http://archive.6502.org/datasheets/wdc_65816_programming_manual.pdf), Written by: David Eyes and Ron Lichty- All rights owned by WDC
